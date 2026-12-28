@@ -76,7 +76,7 @@ function Portfolio() {
       desc: "A platform built to empower women through networking programs, skills development and access to essential resources and empowering independent financially secure lives.",
       stacks: ["ReactJs", "TailwindCSS", "Javascript"],
       img: cygnetsquare,
-      link:"https://cygnetsquare.com",
+      link: "https://cygnetsquare.com",
     },
     {
       id: "ffs",
@@ -122,6 +122,12 @@ function Portfolio() {
 
   const jobPositions = [
     {
+      company: "Freelance",
+      role: "Full-Stack & Mobile App Developer",
+      duration: "February 2024 - Present",
+      desc: "Building frontend interfaces, full-stack systems and mobile apps that solve real problems for people, using whichever tools best fit the job.",
+    },
+    {
       company: "Felamok IT Services",
       role: "Frontend Developer & Cybersecurity Intern",
       duration: "4th July 2025 - 4th October 2025",
@@ -133,7 +139,7 @@ function Portfolio() {
     },
     {
       company: "Visium Studios",
-      role: "Product Designer & Developer",
+      role: "Lead Frontend Engineer & Developer",
       duration: "25th August 2026 - Till Date",
       desc: `Visium Studios is a visual systems studio building brands, digital experiences, and visual worlds for ambitious companies. I worked there as the Lead Developer, responsible for building and managing the studio’s web systems, as well as developing and maintaining web systems for clients they onboarded.
               I worked closely with the branding and motion teams to translate creative concepts into high-quality digital products, ensuring each project met both the studio’s standards and client expectations.
