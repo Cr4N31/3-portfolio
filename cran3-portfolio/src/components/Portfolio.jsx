@@ -99,7 +99,7 @@ function Portfolio() {
       title: "Luxiaviation One",
       desc: "A website rebrand concept for a private airline.",
       stacks: ["React", "Vite", "TailwindCSS", "Vercel"],
-      img: ApexHuntress,
+      img: Luxiaviation,
       link: "http://luxiationone.vercel.app/",
     },
     {
