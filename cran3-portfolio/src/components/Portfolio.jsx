@@ -3,7 +3,7 @@ import CursorWarpField from "../context/CursorWarpField";
 import cygnetsquare from "../assets/img/cygnetsquare.png";
 import forfoxsake from "../assets/img/forfoxsake.png";
 import NewWolfOrder from "../assets/img/NewWolfOrder.png";
-import ApexHuntress from "../assets/img/ApexHuntress.png";
+import Luxiaviation from "../assets/img/luxiaviation.png";
 import Maxify from "../assets/img/maxify.png";
 import OneclickTutors from "../assets/img/OneclickTutors.png";
 
@@ -95,12 +95,12 @@ function Portfolio() {
       link: "https://new-wolf-order.vercel.app/",
     },
     {
-      id: "apex-huntress",
-      title: "Apex Huntress",
-      desc: "A 369-piece NFT collection site built on the Cronos network.",
+      id: "luxiaviation",
+      title: "Luxiaviation One",
+      desc: "A website rebrand concept for a private airline.",
       stacks: ["React", "Vite", "TailwindCSS", "Vercel"],
       img: ApexHuntress,
-      link: "https://www.apexhuntress.com/",
+      link: "http://luxiationone.vercel.app/",
     },
     {
       id: "maxify",
